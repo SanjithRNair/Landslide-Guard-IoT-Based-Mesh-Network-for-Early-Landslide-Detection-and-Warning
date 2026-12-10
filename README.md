@@ -134,4 +134,4 @@ Tipping-bucket rain gauge, more nodes with multi-hop relaying and 2-of-N voting,
 
 ## License
 
-Add a license of your choice (for example MIT).
+MIT
