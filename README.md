@@ -1,0 +1,2 @@
+# Landslide-Guard-IoT-Based-Mesh-Network-for-Early-Landslide-Detection-and-Warning
+LandslideGuard: low-cost IoT landslide early-warning system. ESP32 nodes with MPU-6050 tilt and soil-moisture sensors send readings over LoRa (433 MHz) to a gateway. A Python dashboard computes a weighted risk score (NORMAL/WATCH/ALARM, with hysteresis) and triggers a local buzzer. No cellular or internet needed at the slope.
